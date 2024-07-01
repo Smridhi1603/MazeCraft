@@ -8,5 +8,5 @@ Mazecraft is a Haskell project that implements pathfinding algorithms for naviga
 Features:
 
 Maze Generation: Generates a maze using Kruskal's algorithm, ensuring an efficient representation of the maze structure.
-Pathfinding: Implements the A* search algorithm to find the shortest path from a designated start point to a goal point within the maze.
+Pathfinding: Implements the A-star search algorithm to find the shortest path from a designated start point to a goal point within the maze.
 Haskell Implementation: Leverages the power and expressiveness of Haskell for a clean and functional approach to maze navigation.
