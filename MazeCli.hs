@@ -81,4 +81,6 @@ validateGridSize [] = False
 validateGridSize ['-'] = False
 validateGridSize input = isInt input && (read input <= 50) && (read input >= 2)
 
-
+isInt :: String -> Bool
+isInt [] = False
+isInt (x:xs) = all isDigit xs && (x == '-' || isDigit x)
