@@ -14,7 +14,7 @@ main = do
    verifyArgsOrQuit args
    seed <- getSeed args
    putStrLn "---"
-   putStrLn "Welcome to Mazekell!"
+   putStrLn "Welcome to MazeCraft!"
    putStrLn "---"
    putStrLn "Controls:"
    putStrLn "Use WASD or Arrow Keys to make your way to the end of the maze."
