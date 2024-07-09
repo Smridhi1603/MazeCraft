@@ -28,3 +28,15 @@ main = do
    let (maze, gridInteger, nextGen) = createMaze mazeSize (getRandomGen seed)
    createGUI maze gridInteger nextGen
 
+getNum :: String -> IO Int
+getNum prompt =
+  getFromStdin prompt getLine validateGridSize read
+
+getFromStdin :: String -> (IO a) -> (a -> Bool) -> (a -> b) -> IO b
+getFromStdin prompt inputF isOk transformOk = do
+  input <- inputF
+  if isOk input
+     then return $ transformOk input
+     else do
+       putStrLn prompt
+       getFromStdin prompt inputF isOk transformOk
