@@ -1,0 +1,30 @@
+module MazeCli where
+
+import Data.Char
+import System.Environment
+import System.Exit
+import System.Random
+import Maze
+import MazeUtils
+import GUI
+
+main :: IO()
+main = do
+   args <- getArgs
+   verifyArgsOrQuit args
+   seed <- getSeed args
+   putStrLn "---"
+   putStrLn "Welcome to Mazekell!"
+   putStrLn "---"
+   putStrLn "Controls:"
+   putStrLn "Use WASD or Arrow Keys to make your way to the end of the maze."
+   putStrLn "Press R to reset your position to the start of the maze."
+   putStrLn "Press Escape to close the game."
+   putStrLn "---"
+   putStrLn "Game Settings:"
+   showSeed seed
+   putStrLn "Please enter the grid size (2 <= x <= 50):"
+   mazeSize <- getNum "Please enter a valid integer (2 <= x <= 50):"
+   let (maze, gridInteger, nextGen) = createMaze mazeSize (getRandomGen seed)
+   createGUI maze gridInteger nextGen
+
