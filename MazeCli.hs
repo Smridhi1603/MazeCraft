@@ -76,3 +76,9 @@ verifyArgs [] = True
 verifyArgs [['-']] = False
 verifyArgs (x:xs) = Prelude.null xs && isInt x
 
+validateGridSize :: String -> Bool
+validateGridSize [] = False
+validateGridSize ['-'] = False
+validateGridSize input = isInt input && (read input <= 50) && (read input >= 2)
+
+
