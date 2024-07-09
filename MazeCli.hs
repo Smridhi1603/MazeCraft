@@ -40,3 +40,47 @@ getFromStdin prompt inputF isOk transformOk = do
      else do
        putStrLn prompt
        getFromStdin prompt inputF isOk transformOk
+
+getRandomGen :: Int -> StdGen
+getRandomGen seed = mkStdGen seed
+
+getSeed :: [String] -> IO Int
+getSeed [] = getRandomSeed
+getSeed (x:_) = return $ read x
+
+getRandomSeed :: IO Int
+getRandomSeed = do
+  randomSrc <- getStdGen
+  return $ fst $ random $ randomSrc
+
+
+showSeed :: Int -> IO ()
+showSeed seed = putStrLn $ "The random seed is " ++ show seed ++ "."
+
+
+verifyArgsOrQuit :: [String] -> IO ()
+verifyArgsOrQuit args =
+  if verifyArgs args
+     then putStrLn "args ok!"
+     else exitWithBadArgs
+
+exitWithBadArgs :: IO ()
+exitWithBadArgs = do
+  progName <- getProgName
+  putStrLn $ "Arg must be an Integer."
+  putStrLn $ "Use: " ++  progName ++ " [optional seed]"
+  exitWith $ ExitFailure 1
+
+verifyArgs :: [String] -> Bool
+verifyArgs [] = True
+verifyArgs [['-']] = False
+verifyArgs (x:xs) = Prelude.null xs && isInt x
+
+validateGridSize :: String -> Bool
+validateGridSize [] = False
+validateGridSize ['-'] = False
+validateGridSize input = isInt input && (read input <= 50) && (read input >= 2)
+
+isInt :: String -> Bool
+isInt [] = False
+isInt (x:xs) = all isDigit xs && (x == '-' || isDigit x)
