@@ -8,7 +8,7 @@ main = do
   -- Create a window
   window <- Gtk.windowNew [Gtk.windowType := Gtk.WindowTypeToplevel]
 
-  -- Set the window title
+  
   Gtk.set window [Gtk.windowTitle := "My GUI"]
 
   -- Create a button
