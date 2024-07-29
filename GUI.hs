@@ -11,7 +11,7 @@ width, height :: Int
 width = 800
 height = 800
 
--- window properties
+
 window :: Display
 window = InWindow "Maze Game" (width, height) (100, 100)
 
