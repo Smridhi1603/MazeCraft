@@ -37,78 +37,83 @@
         \begin{LARGE}
             \color{red}Maze Game with different grid size \newline
         \end{LARGE}%
-
+        \begin{Large}
         \color{black}Created a Maze Game which has a grid size of range 2 to 50 purely in Haskell Language using Prim's Algorithm.\\
+        \end{Large}
     \end{center}
 \end{frame}
 
 % Tech-stack
 \section{Tech-Stack}
 \begin{frame}{\textbf{Tech-Stack}}
+    \begin{Large}
     \begin{itemize}
-         \item Haskell
-         \item GUI - Gloss(library) in Haskell
+         \item Haskell\\
+         \item GUI - Gloss(library) in Haskell\\
+    \end{itemize}
+    \end{Large}
+\end{frame}
+
+
+% Status: Week 1 
+\section{Status: Week 1}
+\begin{frame}{\textbf{WEEK 1}}
+    \begin{itemize}
+        \begin{Large}
+            \item Learnt basics of Haskell Language.\\
+            \item Practiced some basic programs for better understanding.\\
+            \item Learnt about the Prim's algorithm to generate the maze.\\
+        \end{Large}
+    \end{itemize}
+\end{frame}
+
+% Status: Week 2
+\section{Status: Week 2}
+\begin{frame}{\textbf{WEEK 2}}
+    \begin{itemize}
+         \begin{Large}
+            \item Learned how to implement GUI in Haskell.\\
+            \item Implemented GUI in Maze Genration.\\
+            \item Used Gloss Library for GUI of Maze Craft.\\
+          \end{Large}
     \end{itemize}
 \end{frame}
 
 
-% Week-wise Report
-\section{Week-wise Report - WEEK 1}
-\begin{frame}{\textbf{Week-wise Report - WEEK 1}}
+
+% Status: Week 3
+\section{Status: Week 3}
+\begin{frame}{\textbf{WEEK 3}}
     \begin{itemize}
-        \item Learnt basic Syntax and basics of Haskell Language and practiced some basic programs for better understanding.
-         % \item Learned how to implement GUI in haskell and implemented it in basic programs to get a better understanding of GUI.
-         \item Learnt about the algorithm to generate the Maze using Prim's algorithm and implemented it in the program to get the desired output.
-    \end{itemize}
-\end{frame}
-
-% Week-wise Report
-\section{Week-wise Report - WEEK 2}
-\begin{frame}{\textbf{Week-wise Report - WEEK 2}}
-    \begin{itemize}
-         \item Learnt how to implement GUI in haskell and implemented it in basic programs to get a better understanding of GUI.
-         \item Finally implemented the Maze generated using Prim's algorithm and added it to a simple GUI window using a library named Gloss in Haskell.
-    \end{itemize}
-\end{frame}
-
-
-
-% Week-wise Report
-\section{Week-wise Report - WEEK 3}
-\begin{frame}{\textbf{Week-wise Report - WEEK 3}}
-    \begin{itemize}
-         \item Made changes in the GUI structure.
-         \item Added a functionality of generating a MAZE with numerous grid sizes ranging from 2 to 50.
+         \begin{Large}
+         \item Made changes in the GUI structure.\\
+         \item Added MAZE with numerous grid sizes ranging from 2 to 50.\\
+         \end{Large}
     \end{itemize}
 \end{frame}
 
 % Functionalities included in the project
-\section{Functionalities included in the project}
-\begin{frame}{\textbf{Functionalities included in the project}}
+\section{Functionalities}
+\begin{frame}{\textbf{Functionalities}}
     \begin{itemize}
-        \item User can play with a MAZE size ranging from 2 to 50.
-        \item This project includes seed functionality which enables the generation of a different Maze the moment user completes the current Maze.
+        \begin{Large}
+        \item User can play with a MAZE size ranging from 2 to 50.\\
+        \item This project includes seed functionality.\\
+        \item SEED enables the generation of a different Maze after completion of the current Maze.
+        \end{Large}
     \end{itemize}
 \end{frame}
 
 
-% Overview of the code
-\section{Overview of the code}
-\begin{frame}{\textbf{Overview of the code}}
-    \begin{itemize}
-         \item MazeCli.hs - The MazeCli module is a command-line interface for a maze game. It handles argument parsing, seed generation, user interaction for grid size input, maze creation, and launching a graphical interface. It employs various helper functions for input validation and user prompts.
-         \item Maze.hs - It contains Prims's algorithm for the generation of the Maze.
-         \item MazeUtils.hs - It contains functions which facilitate various operations needed in maze generation and manipulation, making the code modular and easier to maintain.
-         \item GUI.hs - Contains code for the basic creation of GUI.
-    \end{itemize}
-\end{frame}
 
 % What is Prim's algorithm ?
 \section{What is Prim's algorithm ?}
 \begin{frame}{\textbf{What is Prim's algorithm ?}}
-    \begin{itemize}
-         \item Prim's algorithm generates mazes by treating the maze as a graph. It begins with a grid of cells, all initially walls. A random cell is selected as the starting point, marked as part of the maze, and its walls are added to a priority queue. The algorithm removes the wall with the lowest weight (or randomly) from the queue. If the cell on the opposite side isn't part of the maze, the wall becomes a passage, and the cell is added to the maze. Its neighboring walls are then added to the queue. This continues until all cells are connected, creating a fully connected, loop-free maze.
-    \end{itemize}
+    \begin{figure}
+        \centering
+        \includegraphics[width=1.0\linewidth]{prims.jpg}
+        \label{fig: enter-label}
+    \end{figure}
 \end{frame}
 
 % Why Gloss Haskell Library
@@ -160,7 +165,6 @@
     \end{itemize}
 \end{frame}
 
-<<<<<<< HEAD
 % Learnings
 \section{Thank you}
 \begin{frame}
@@ -174,10 +178,8 @@
     \end{figure}
 
 \end{frame}
-=======
-%Thank You
 
->>>>>>> 4086f85e27ec49547542775156f5f74f6713c413
+
 
 % End document
 \end{document}
